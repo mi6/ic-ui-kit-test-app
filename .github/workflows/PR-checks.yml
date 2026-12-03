@@ -28,3 +28,9 @@ jobs:
 
       - name: Prettier
         run: npm run prettier
+
+      - name: ESLint
+        run: npm run lint
+
+      - name: Jest
+        run: npm test -- --runInBand
