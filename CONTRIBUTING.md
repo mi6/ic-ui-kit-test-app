@@ -76,6 +76,8 @@ yarn run develop
 
 5. Make your changes, keeping to the [coding standards and practices](#coding-standards-and-practices).
 6. Commit your changes, as per the [Git commit style guide](#git-commit) and push to your branch.
+
+   After `npm install`, Git hooks are set up automatically. Run `npm run commit` to create a conventional commit; the prompt will guide you through its type, scope and description. The pre-commit hook checks formatting, lint and unit tests, and the commit-msg hook validates the message. If a check fails, fix the reported issue and commit again.
 7. Submit a [pull request](#pull-requests) to merge to the `develop` branch in the original repository:
 
    - Click on `Compare & pull request`.
